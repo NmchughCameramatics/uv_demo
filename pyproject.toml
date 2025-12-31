@@ -1,0 +1,14 @@
+[project]
+name = "uv-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "==3.10.19"
+dependencies = [
+    "boto3",
+    "cam-orm-arm64==3.5.0"
+]
+
+[[tool.uv.index]]
+name = "cam-orm"
+url = "https://gy6o8w1na5.execute-api.us-east-1.amazonaws.com/Prod"
